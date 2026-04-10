@@ -1,0 +1,15 @@
+# Core libraries
+numpy
+pandas
+
+# Machine Learning
+scikit-learn
+
+# Visualization
+matplotlib
+
+# Web App
+streamlit
+
+# Model saving/loading
+pickle-mixin

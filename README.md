@@ -133,6 +133,11 @@ Suggestion: Energy usage is optimal
 📈 Visualization
 The system also provides trend graphs to show how energy consumption changes based on different inputs.
 
+## 📸 Screenshots
+### 🖥️ User Interface
+![UI Screenshot](screenshots/ui.png)
+
+
 💡 Key Features
 Easy-to-use interface
 Real-time prediction system
